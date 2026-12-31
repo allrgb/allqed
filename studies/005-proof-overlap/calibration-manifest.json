@@ -1,0 +1,30 @@
+{
+  "algorithm": "proof-membership-gray-grid-v1",
+  "source": {
+    "kind": "small kernel graph calibration",
+    "graph_sha256": "855976d1eec9a2a90eb02b4536166353398f8516374a9f94d86d815245d13b58"
+  },
+  "report_sha256": "a198ae8fcc193f480145b4d2bc91d231732c030995d8b454512245aeaa960be1",
+  "pixels_per_declaration": {
+    "numerator": 1552,
+    "denominator": 97
+  },
+  "images": {
+    "proof-calibration-full.png": {
+      "verification": {
+        "pixels": 16777216,
+        "unique_colors": 16777216,
+        "decoded_rgb_sha256": "000ed3efb6768f230a782084f7a777de6395a8bdb2d6ac77cad381ab7929b52c"
+      },
+      "png_sha256": "1f413a739d08f7783ac29611dafcb286e31f90b082ce9ef6738da06fa8353755"
+    },
+    "proof-calibration-statement.png": {
+      "verification": {
+        "pixels": 16777216,
+        "unique_colors": 16777216,
+        "decoded_rgb_sha256": "773a30b40ca237a2182587268ffe92627cc5d239e7bd391561616ad704aac733"
+      },
+      "png_sha256": "f3c4724be9597e26359f3cbf6d969ef5d8079a56024e99bffe03fea341a1c08f"
+    }
+  }
+}
