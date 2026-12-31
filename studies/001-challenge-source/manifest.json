@@ -1,0 +1,44 @@
+{
+  "algorithm": "challenge-source-v1",
+  "source": {
+    "sha256": "7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d",
+    "bytes": 1927468,
+    "lines": 37779,
+    "line_categories": {
+      "blank": {
+        "lines": 11610,
+        "bytes": 11610
+      },
+      "comment-prefix": {
+        "lines": 0,
+        "bytes": 0
+      },
+      "environment-prefix": {
+        "lines": 10265,
+        "bytes": 384908
+      },
+      "declaration-prefix": {
+        "lines": 5102,
+        "bytes": 492163
+      },
+      "proof-prefix": {
+        "lines": 476,
+        "bytes": 34769
+      },
+      "other": {
+        "lines": 10326,
+        "bytes": 1004018
+      }
+    }
+  },
+  "dimensions": [
+    4096,
+    4096
+  ],
+  "pixels": 16777216,
+  "decoded_rgb_sha256": "de8a887b7dad39884622b0463842877e204edf2a027f754deac20644b923e13b",
+  "png_sha256": "da5fa0796d4c8632a8b406678cbeae0b55ac546891959121ae4da949e5cd4f98",
+  "allocated_lines": 37779,
+  "spatial_intervals": "source order, cumulative byte weights, Hilbert distance",
+  "palette_intervals": "lexical category, stripped line bytes, original line index; Morton RGB"
+}
