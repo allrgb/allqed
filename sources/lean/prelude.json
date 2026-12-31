@@ -1,0 +1,9 @@
+{
+  "url": "https://raw.githubusercontent.com/jasisz/susz/6fe162396ac32cb9905705f435cb7e6982dc30c9/tests/corpus/init-prelude.ndjson.gz",
+  "commit": "6fe162396ac32cb9905705f435cb7e6982dc30c9",
+  "git_blob": "bd345afc7917a8bae7be83b8a0560c835dd6f8e6",
+  "bytes": 559065,
+  "sha256": "8a5e1b808dec41b6546192817eb4670427cf72724894170ef1b680f2c17a56ff",
+  "module": "Init.Prelude",
+  "license": "Apache-2.0"
+}

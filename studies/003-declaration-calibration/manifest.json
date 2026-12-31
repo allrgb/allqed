@@ -1,0 +1,59 @@
+{
+  "algorithm": "declaration-matrix-v1",
+  "graph_sha256": "855976d1eec9a2a90eb02b4536166353398f8516374a9f94d86d815245d13b58",
+  "stats": {
+    "nodes": 2106,
+    "edges": 11728,
+    "expressions": 54799,
+    "names": 7373,
+    "kinds": {
+      "axiom": 3,
+      "ctor": 154,
+      "def": 1527,
+      "inductive": 126,
+      "opaque": 10,
+      "quot": 4,
+      "rec": 128,
+      "thm": 154
+    },
+    "roles": {
+      "rec_rule": 453,
+      "structural": 593,
+      "type": 6312,
+      "value": 10189
+    },
+    "self_edges": 7
+  },
+  "source": {
+    "url": "https://raw.githubusercontent.com/jasisz/susz/6fe162396ac32cb9905705f435cb7e6982dc30c9/tests/corpus/init-prelude.ndjson.gz",
+    "commit": "6fe162396ac32cb9905705f435cb7e6982dc30c9",
+    "git_blob": "bd345afc7917a8bae7be83b8a0560c835dd6f8e6",
+    "bytes": 559065,
+    "sha256": "8a5e1b808dec41b6546192817eb4670427cf72724894170ef1b680f2c17a56ff",
+    "module": "Init.Prelude",
+    "license": "Apache-2.0"
+  },
+  "dimensions": [
+    4096,
+    4096
+  ],
+  "target": "Nat.mod_lt",
+  "rendered_nodes": 209,
+  "rendered_edges": 1251,
+  "role_pixels": {
+    "0": 16298652,
+    "1": 203848,
+    "2": 10303,
+    "3": 0,
+    "4": 31474,
+    "5": 212955,
+    "6": 10683,
+    "7": 9301
+  },
+  "verification": {
+    "pixels": 16777216,
+    "unique_colors": 16777216,
+    "decoded_rgb_sha256": "6e931c3e15854c9c14f8b54965236a0a57e2b0ab99195e337f29ed3337751829"
+  },
+  "png_sha256": "46fed45a5d1d23f1b71945aa093aa56f5aad44e321b1f0c37a8ef7df77b09372"
+}

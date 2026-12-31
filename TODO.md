@@ -6,6 +6,8 @@
 - [ ] Explore compositions that show the 643 source module-reset markers and the final Results namespaces.
 - [x] Extract a source-module import cone and cross-check its file set and statistics against an independent audit.
 - [x] Render and verify a radial exact-allRGB module graph.
+- [x] Validate a small real lean4export 3.1.0-format export against an independent reference extractor and render a declaration cone.
+- [ ] Obtain a pinned compact GL(n) kernel export and extract its actual declaration references.
 - [ ] Design or reuse a streaming reader for Lean's exported proof declarations; validate on a small export before the monolithic GL(n) export (investigate [lean4export-dag](https://github.com/LostInIntrospection/lean4export-dag)).
 - [ ] Build a declaration dependency DAG from actual expression references, with a precise schema and test fixtures.
 - [ ] Distinguish shared dependencies from those specific to each headline theorem; account for bundled and duplicate headlines.

@@ -12,6 +12,8 @@ Each full-scale artwork is a 4096 × 4096 RGB image containing exactly 16,777,21
 
 [002 — Riemann import cone](studies/002-riemann-imports/README.md) maps 649 source modules and 1,195 internal import edges using a radial, hue-partitioned allRGB composition. Its module set and graph statistics are cross-checked against the independent audit. It is not a kernel-level proof graph.
 
+[003 — Declaration calibration](studies/003-declaration-calibration/README.md) extracts real expression references from Lean core and maps a 209-declaration cone of `Nat.mod_lt` as a role-colored adjacency matrix. This is a calibration step, not a GL(n) proof export.
+
 ## Reproduce
 
 Python 3.12 is recommended; the initial run used Python 3.12.16. Use your preferred virtual environment.
