@@ -23,3 +23,18 @@ The verifier separately decodes the final image and counts exact RGB codes in a 
 The classification examines only the leading tokens of individual lines, using a fixed set of prefixes. It is not a Lean parser: it does not resolve definitions, scopes, multiline comments, tactics or semantic meaning. The map is faithful to the source bytes and these declared heuristics only.
 
 For a real dependency atlas, extract declaration references from the exported, elaborated proof expressions rather than guessing from textual identifiers. Define which kinds of references count, deduplicate nodes and edges, record the export checksum, and validate the construction on small known examples. Keep verification and mathematical fidelity as separate questions.
+
+## Intermediate graph: source-module imports
+
+Study 002 separates module-level reachability from declaration-level proof
+dependencies. It uses a pinned static source index, constructs the induced
+reachable import DAG, rejects cycles and compares its module paths and several
+statistics with a separately published audit. The edges are source import
+relationships, not expression references. See the [study](../studies/002-riemann-imports/README.md)
+for the limitations, attribution and exact mapping.
+
+The radial renderer uses two complete partitions: pixels by angular sector,
+and the RGB cube by hue-sorted intervals of matching cardinality. Within each
+sector, matching ranks of pixel scores and color luminances is bijective,
+including ties (resolved by stable ordering). Thus the complete render uses
+each RGB code once, independently of the shape or interpretation of the graph.

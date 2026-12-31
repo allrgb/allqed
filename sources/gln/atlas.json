@@ -1,0 +1,33 @@
+{
+  "upstream_commit": "2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474",
+  "index_repository": "https://github.com/KokunoYumeto/gln-atlas",
+  "index_commit": "9e299383872c4326f47457a42874f5f2ca16a757",
+  "index_license": "CC0-1.0",
+  "root_module": "GaussianModel.Foundations.RiemannHypothesisAndCodes",
+  "files": {
+    "imports.tsv.gz": {
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/gln-atlas/9e299383872c4326f47457a42874f5f2ca16a757/index/imports.tsv.gz",
+      "sha256": "6e93c54801bd6f105adaad03d332f7e93f81d3042168f750dd9dfd06fc32f2f7",
+      "bytes": 3414216
+    },
+    "modules.tsv.gz": {
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/gln-atlas/9e299383872c4326f47457a42874f5f2ca16a757/index/modules.tsv.gz",
+      "sha256": "850682b5ca7bfc8aaed6aac719a93c69f90201ae5d1984ae67e11494cc8b69cb",
+      "bytes": 2330963
+    },
+    "GLN_MINIMAL_CONES_AND_LINEAGE.json": {
+      "url": "https://raw.githubusercontent.com/mathadoor-labs/gln-independent-audit/c1d8dfd2f4535aceea1b900c72810f58cba48ef8/manifests/GLN_MINIMAL_CONES_AND_LINEAGE.json",
+      "sha256": "73c89590601486c899cf42ad7150444811f182cb909a89cd98ed8a97721b9859",
+      "bytes": 69015
+    }
+  },
+  "audit_repository": "https://github.com/mathadoor-labs/gln-independent-audit",
+  "audit_commit": "c1d8dfd2f4535aceea1b900c72810f58cba48ef8",
+  "root_source_imports": [
+    "GaussianModel.Foundations.Assembly.RiemannHypothesis",
+    "GaussianModel.Foundations.Assembly.HypothesisComparison",
+    "GaussianModel.Foundations.Assembly.CriticalLine",
+    "GaussianModel.Foundations.Assembly.GatesAndCharges",
+    "GaussianModel.Foundations.Categories.Main"
+  ]
+}

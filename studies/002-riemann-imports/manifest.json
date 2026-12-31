@@ -1,0 +1,39 @@
+{
+  "algorithm": "riemann-import-radial-v1",
+  "graph_sha256": "ede7cefbf3d105b76522298503274c6d6bca6fa8c5091bd7cd975f40de655481",
+  "stats": {
+    "nodes": 649,
+    "edges": 1195,
+    "external_edges": 32,
+    "max_root_distance": 13,
+    "longest_path_edges": 32
+  },
+  "checks": {
+    "independent_audit_exact_file_set": true,
+    "independent_audit_stats": true,
+    "root_direct_imports_match_pinned_source": true
+  },
+  "provenance": {
+    "upstream_commit": "2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474",
+    "index_commit": "9e299383872c4326f47457a42874f5f2ca16a757",
+    "audit_commit": "c1d8dfd2f4535aceea1b900c72810f58cba48ef8",
+    "source_sha256": {
+      "imports.tsv.gz": "6e93c54801bd6f105adaad03d332f7e93f81d3042168f750dd9dfd06fc32f2f7",
+      "modules.tsv.gz": "850682b5ca7bfc8aaed6aac719a93c69f90201ae5d1984ae67e11494cc8b69cb",
+      "GLN_MINIMAL_CONES_AND_LINEAGE.json": "73c89590601486c899cf42ad7150444811f182cb909a89cd98ed8a97721b9859"
+    }
+  },
+  "dimensions": [
+    4096,
+    4096
+  ],
+  "layout": "radius = shortest import distance from root; angle = namespace sector and lexicographic position",
+  "color": "unique RGB cube, angular hue partition, score/luminance rank matching",
+  "scope": "internal module-import edges only; external Mathlib imports counted but not drawn",
+  "verification": {
+    "pixels": 16777216,
+    "unique_colors": 16777216,
+    "decoded_rgb_sha256": "d7509af37e2d7af077f1c9d1bfbfd17116afc7d79728c3c0762618472925704d"
+  },
+  "png_sha256": "0a4e39c29caa2a15060acfda9dd2275717137c4014f7be8f50594507756c0cce"
+}

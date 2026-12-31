@@ -6,9 +6,11 @@ allQED is an experimental allRGB project for visualizing formal mathematics, beg
 
 Each full-scale artwork is a 4096 × 4096 RGB image containing exactly 16,777,216 different colors. Source versions, mapping algorithms and verification results must be reproducible. A source-inspired artifact is not a mathematical proof or evidence that a conjecture has been resolved.
 
-## First study
+## Studies
 
 [001 — Challenge source](studies/001-challenge-source/README.md) maps the 37,779 lines of the pinned GL(n) challenge file to a Hilbert curve using byte-weighted allocations and a bijective Morton-order RGB palette. Its output is a source atlas, not a proof-dependency atlas.
+
+[002 — Riemann import cone](studies/002-riemann-imports/README.md) maps 649 source modules and 1,195 internal import edges using a radial, hue-partitioned allRGB composition. Its module set and graph statistics are cross-checked against the independent audit. It is not a kernel-level proof graph.
 
 ## Reproduce
 
