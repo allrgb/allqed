@@ -1,0 +1,37 @@
+{
+  "algorithm": "statement-membership-gray-grid-v1",
+  "membership_sha256": "8fb39e82d65daf3030fa74f629195a50ee2250821e43485d803f1c8e3c7ae718",
+  "upstream_commit": "2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474",
+  "stats": {
+    "declarations": 13861,
+    "role_rows": 434232,
+    "distinct_pairs": 373269,
+    "roles": {
+      "ctor": 59956,
+      "type": 178435,
+      "value": 185663,
+      "inductive_type": 10178
+    },
+    "selected_union": 10750,
+    "project_union": 7545,
+    "boundary_union": 3205,
+    "shared_by_all": 176,
+    "multiple_memberships": 4761,
+    "nonempty_masks": 123
+  },
+  "checks": {
+    "all_29_published_cone_counts_match": true,
+    "eight_mask_fixed_point_matches": true
+  },
+  "dimensions": [
+    4096,
+    4096
+  ],
+  "pixels_per_declaration": 16,
+  "verification": {
+    "pixels": 16777216,
+    "unique_colors": 16777216,
+    "decoded_rgb_sha256": "9410421cae5dcdf67ef203d4b464749d427ebaf715dbaeeb708fa311f96c1a4f"
+  },
+  "png_sha256": "8d8f691f986e9f9dcae04bd47deff92b6d398522cd3216783fce1fccc139c975"
+}

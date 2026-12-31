@@ -1,0 +1,2093 @@
+{
+  "scope": "statement layer only; immediate library boundary, no theorem proof bodies",
+  "source": {
+    "release": "https://github.com/LostInIntrospection/lean4export-dag/releases/tag/gln-2e2c0bfdd88e-stmt-v5",
+    "download_base": "https://github.com/LostInIntrospection/lean4export-dag/releases/download/gln-2e2c0bfdd88e-stmt-v5/",
+    "reference_metrics": "https://github.com/LostInIntrospection/lean4export-dag/blob/002909aa74adc3db4c7ef456e6c66fb1af228ebe/docs/gln_all29_headlines.md",
+    "upstream_commit": "2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474",
+    "extractor_commit": "002909aa74adc3db4c7ef456e6c66fb1af228ebe",
+    "solution_uncompressed_sha256": "c3072ccce91fe4e6e9cd4019a5508ec39d721cca6058f24f0f20f2fb586dc5c7",
+    "files": {
+      "MANIFEST.json": {
+        "bytes": 1814,
+        "sha256": "fbb4f1630b5aa6a5155369d467764fea8b666e0780247bbeac26f8f8b3f100b2"
+      },
+      "declarations_stmt.csv.zst": {
+        "bytes": 68280,
+        "sha256": "dc6faad447204d6f7ae1652974db97dc21114525ae0f3a1535fa2916c122a32f"
+      },
+      "dep_edges_stmt.csv.zst": {
+        "bytes": 1633446,
+        "sha256": "27fa1883d4b5eaf8173d7b6a4641e505299993831db282baf903767e71dd1073"
+      }
+    },
+    "reference_cones": {
+      "Results.words": [
+        2916,
+        1958
+      ],
+      "Results.cusp_forms_are_covers": [
+        1514,
+        1393
+      ],
+      "Results.ramanujan_selberg": [
+        818,
+        1130
+      ],
+      "Results.riemann_hypothesis_standard_and_pairs": [
+        772,
+        975
+      ],
+      "Results.base_change_induction_strong_artin": [
+        1704,
+        1613
+      ],
+      "Results.purity_and_riemann_hypothesis": [
+        1652,
+        1561
+      ],
+      "Results.eigenvalue_one_quarter_implies_artin": [
+        959,
+        1210
+      ],
+      "Results.cusp_forms_equiv_irreducible_representations": [
+        2255,
+        1601
+      ],
+      "Results.functoriality_all_representations": [
+        3411,
+        1859
+      ],
+      "Results.galois_to_automorphic": [
+        2213,
+        1761
+      ],
+      "Results.riemann_hypothesis_automorphic_and_sato_tate": [
+        1549,
+        1447
+      ],
+      "Results.automorphic_to_galois": [
+        2187,
+        1620
+      ],
+      "Results.arithmetic_representations_de_rham": [
+        1398,
+        1476
+      ],
+      "Results.weight_monodromy_theorem": [
+        1939,
+        1626
+      ],
+      "Results.artin_type_implies_artin": [
+        1901,
+        1550
+      ],
+      "Results.weights_zero_one_iff_abelian_varieties": [
+        1812,
+        1801
+      ],
+      "Results.hasse_weil_smooth_proper": [
+        2598,
+        2031
+      ],
+      "Results.section_conjecture_theorem": [
+        1827,
+        1814
+      ],
+      "Results.p_curvature_theorem": [
+        92,
+        424
+      ],
+      "Results.ramanujan": [
+        818,
+        1130
+      ],
+      "Results.riemannForMotives": [
+        3487,
+        2189
+      ],
+      "Results.automorphyOfMotives": [
+        3303,
+        2137
+      ],
+      "Results.grandRiemann": [
+        1604,
+        1456
+      ],
+      "Results.eigenvalueOneQuarter": [
+        2266,
+        1794
+      ],
+      "Results.points_are_zeros_definition": [
+        519,
+        696
+      ],
+      "Results.shtukas_definition": [
+        1783,
+        1198
+      ],
+      "Results.periodRings": [
+        800,
+        688
+      ],
+      "Results.arthurForm": [
+        78,
+        354
+      ],
+      "Results.genericTempered": [
+        63,
+        349
+      ]
+    },
+    "selected": [
+      "Results.words",
+      "Results.ramanujan_selberg",
+      "Results.grandRiemann",
+      "Results.weight_monodromy_theorem",
+      "Results.hasse_weil_smooth_proper",
+      "Results.section_conjecture_theorem",
+      "Results.p_curvature_theorem",
+      "Results.shtukas_definition"
+    ]
+  },
+  "stats": {
+    "declarations": 13861,
+    "role_rows": 434232,
+    "distinct_pairs": 373269,
+    "roles": {
+      "ctor": 59956,
+      "type": 178435,
+      "value": 185663,
+      "inductive_type": 10178
+    },
+    "selected_union": 10750,
+    "project_union": 7545,
+    "boundary_union": 3205,
+    "shared_by_all": 176,
+    "multiple_memberships": 4761,
+    "nonempty_masks": 123
+  },
+  "checked": {
+    "all_29_published_cone_counts_match": true,
+    "eight_mask_fixed_point_matches": true
+  },
+  "headline_counts": {
+    "Results.words": [
+      2916,
+      1958
+    ],
+    "Results.cusp_forms_are_covers": [
+      1514,
+      1393
+    ],
+    "Results.ramanujan_selberg": [
+      818,
+      1130
+    ],
+    "Results.riemann_hypothesis_standard_and_pairs": [
+      772,
+      975
+    ],
+    "Results.base_change_induction_strong_artin": [
+      1704,
+      1613
+    ],
+    "Results.purity_and_riemann_hypothesis": [
+      1652,
+      1561
+    ],
+    "Results.eigenvalue_one_quarter_implies_artin": [
+      959,
+      1210
+    ],
+    "Results.cusp_forms_equiv_irreducible_representations": [
+      2255,
+      1601
+    ],
+    "Results.functoriality_all_representations": [
+      3411,
+      1859
+    ],
+    "Results.galois_to_automorphic": [
+      2213,
+      1761
+    ],
+    "Results.riemann_hypothesis_automorphic_and_sato_tate": [
+      1549,
+      1447
+    ],
+    "Results.automorphic_to_galois": [
+      2187,
+      1620
+    ],
+    "Results.arithmetic_representations_de_rham": [
+      1398,
+      1476
+    ],
+    "Results.weight_monodromy_theorem": [
+      1939,
+      1626
+    ],
+    "Results.artin_type_implies_artin": [
+      1901,
+      1550
+    ],
+    "Results.weights_zero_one_iff_abelian_varieties": [
+      1812,
+      1801
+    ],
+    "Results.hasse_weil_smooth_proper": [
+      2598,
+      2031
+    ],
+    "Results.section_conjecture_theorem": [
+      1827,
+      1814
+    ],
+    "Results.p_curvature_theorem": [
+      92,
+      424
+    ],
+    "Results.ramanujan": [
+      818,
+      1130
+    ],
+    "Results.riemannForMotives": [
+      3487,
+      2189
+    ],
+    "Results.automorphyOfMotives": [
+      3303,
+      2137
+    ],
+    "Results.grandRiemann": [
+      1604,
+      1456
+    ],
+    "Results.eigenvalueOneQuarter": [
+      2266,
+      1794
+    ],
+    "Results.points_are_zeros_definition": [
+      519,
+      696
+    ],
+    "Results.shtukas_definition": [
+      1783,
+      1198
+    ],
+    "Results.periodRings": [
+      800,
+      688
+    ],
+    "Results.arthurForm": [
+      78,
+      354
+    ],
+    "Results.genericTempered": [
+      63,
+      349
+    ]
+  },
+  "bins": [
+    {
+      "mask": 0,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 3111
+    },
+    {
+      "mask": 1,
+      "project": 411,
+      "boundary": 34,
+      "unreached": 0
+    },
+    {
+      "mask": 2,
+      "project": 202,
+      "boundary": 86,
+      "unreached": 0
+    },
+    {
+      "mask": 3,
+      "project": 40,
+      "boundary": 22,
+      "unreached": 0
+    },
+    {
+      "mask": 4,
+      "project": 585,
+      "boundary": 66,
+      "unreached": 0
+    },
+    {
+      "mask": 5,
+      "project": 58,
+      "boundary": 27,
+      "unreached": 0
+    },
+    {
+      "mask": 6,
+      "project": 0,
+      "boundary": 3,
+      "unreached": 0
+    },
+    {
+      "mask": 7,
+      "project": 12,
+      "boundary": 2,
+      "unreached": 0
+    },
+    {
+      "mask": 8,
+      "project": 41,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 9,
+      "project": 709,
+      "boundary": 79,
+      "unreached": 0
+    },
+    {
+      "mask": 10,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 11,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 12,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 13,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 14,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 15,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 16,
+      "project": 822,
+      "boundary": 192,
+      "unreached": 0
+    },
+    {
+      "mask": 17,
+      "project": 167,
+      "boundary": 33,
+      "unreached": 0
+    },
+    {
+      "mask": 18,
+      "project": 0,
+      "boundary": 2,
+      "unreached": 0
+    },
+    {
+      "mask": 19,
+      "project": 1,
+      "boundary": 3,
+      "unreached": 0
+    },
+    {
+      "mask": 20,
+      "project": 39,
+      "boundary": 9,
+      "unreached": 0
+    },
+    {
+      "mask": 21,
+      "project": 152,
+      "boundary": 35,
+      "unreached": 0
+    },
+    {
+      "mask": 22,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 23,
+      "project": 155,
+      "boundary": 48,
+      "unreached": 0
+    },
+    {
+      "mask": 24,
+      "project": 26,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 25,
+      "project": 28,
+      "boundary": 5,
+      "unreached": 0
+    },
+    {
+      "mask": 26,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 27,
+      "project": 3,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 28,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 29,
+      "project": 139,
+      "boundary": 115,
+      "unreached": 0
+    },
+    {
+      "mask": 30,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 31,
+      "project": 253,
+      "boundary": 78,
+      "unreached": 0
+    },
+    {
+      "mask": 32,
+      "project": 999,
+      "boundary": 282,
+      "unreached": 0
+    },
+    {
+      "mask": 33,
+      "project": 0,
+      "boundary": 2,
+      "unreached": 0
+    },
+    {
+      "mask": 34,
+      "project": 0,
+      "boundary": 6,
+      "unreached": 0
+    },
+    {
+      "mask": 35,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 36,
+      "project": 0,
+      "boundary": 12,
+      "unreached": 0
+    },
+    {
+      "mask": 37,
+      "project": 0,
+      "boundary": 5,
+      "unreached": 0
+    },
+    {
+      "mask": 38,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 39,
+      "project": 15,
+      "boundary": 9,
+      "unreached": 0
+    },
+    {
+      "mask": 40,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 41,
+      "project": 0,
+      "boundary": 3,
+      "unreached": 0
+    },
+    {
+      "mask": 42,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 43,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 44,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 45,
+      "project": 0,
+      "boundary": 2,
+      "unreached": 0
+    },
+    {
+      "mask": 46,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 47,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 48,
+      "project": 18,
+      "boundary": 20,
+      "unreached": 0
+    },
+    {
+      "mask": 49,
+      "project": 7,
+      "boundary": 3,
+      "unreached": 0
+    },
+    {
+      "mask": 50,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 51,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 52,
+      "project": 11,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 53,
+      "project": 4,
+      "boundary": 7,
+      "unreached": 0
+    },
+    {
+      "mask": 54,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 55,
+      "project": 33,
+      "boundary": 42,
+      "unreached": 0
+    },
+    {
+      "mask": 56,
+      "project": 9,
+      "boundary": 6,
+      "unreached": 0
+    },
+    {
+      "mask": 57,
+      "project": 583,
+      "boundary": 276,
+      "unreached": 0
+    },
+    {
+      "mask": 58,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 59,
+      "project": 0,
+      "boundary": 6,
+      "unreached": 0
+    },
+    {
+      "mask": 60,
+      "project": 2,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 61,
+      "project": 42,
+      "boundary": 94,
+      "unreached": 0
+    },
+    {
+      "mask": 62,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 63,
+      "project": 104,
+      "boundary": 187,
+      "unreached": 0
+    },
+    {
+      "mask": 64,
+      "project": 92,
+      "boundary": 72,
+      "unreached": 0
+    },
+    {
+      "mask": 65,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 66,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 67,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 68,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 69,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 70,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 71,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 72,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 73,
+      "project": 0,
+      "boundary": 2,
+      "unreached": 0
+    },
+    {
+      "mask": 74,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 75,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 76,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 77,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 78,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 79,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 80,
+      "project": 0,
+      "boundary": 3,
+      "unreached": 0
+    },
+    {
+      "mask": 81,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 82,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 83,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 84,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 85,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 86,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 87,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 88,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 89,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 90,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 91,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 92,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 93,
+      "project": 0,
+      "boundary": 6,
+      "unreached": 0
+    },
+    {
+      "mask": 94,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 95,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 96,
+      "project": 0,
+      "boundary": 24,
+      "unreached": 0
+    },
+    {
+      "mask": 97,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 98,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 99,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 100,
+      "project": 0,
+      "boundary": 3,
+      "unreached": 0
+    },
+    {
+      "mask": 101,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 102,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 103,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 104,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 105,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 106,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 107,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 108,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 109,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 110,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 111,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 112,
+      "project": 0,
+      "boundary": 20,
+      "unreached": 0
+    },
+    {
+      "mask": 113,
+      "project": 0,
+      "boundary": 3,
+      "unreached": 0
+    },
+    {
+      "mask": 114,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 115,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 116,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 117,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 118,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 119,
+      "project": 0,
+      "boundary": 2,
+      "unreached": 0
+    },
+    {
+      "mask": 120,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 121,
+      "project": 0,
+      "boundary": 7,
+      "unreached": 0
+    },
+    {
+      "mask": 122,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 123,
+      "project": 0,
+      "boundary": 2,
+      "unreached": 0
+    },
+    {
+      "mask": 124,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 125,
+      "project": 0,
+      "boundary": 30,
+      "unreached": 0
+    },
+    {
+      "mask": 126,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 127,
+      "project": 0,
+      "boundary": 18,
+      "unreached": 0
+    },
+    {
+      "mask": 128,
+      "project": 1783,
+      "boundary": 321,
+      "unreached": 0
+    },
+    {
+      "mask": 129,
+      "project": 0,
+      "boundary": 4,
+      "unreached": 0
+    },
+    {
+      "mask": 130,
+      "project": 0,
+      "boundary": 14,
+      "unreached": 0
+    },
+    {
+      "mask": 131,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 132,
+      "project": 0,
+      "boundary": 10,
+      "unreached": 0
+    },
+    {
+      "mask": 133,
+      "project": 0,
+      "boundary": 2,
+      "unreached": 0
+    },
+    {
+      "mask": 134,
+      "project": 0,
+      "boundary": 2,
+      "unreached": 0
+    },
+    {
+      "mask": 135,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 136,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 137,
+      "project": 0,
+      "boundary": 8,
+      "unreached": 0
+    },
+    {
+      "mask": 138,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 139,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 140,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 141,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 142,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 143,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 144,
+      "project": 0,
+      "boundary": 15,
+      "unreached": 0
+    },
+    {
+      "mask": 145,
+      "project": 0,
+      "boundary": 8,
+      "unreached": 0
+    },
+    {
+      "mask": 146,
+      "project": 0,
+      "boundary": 4,
+      "unreached": 0
+    },
+    {
+      "mask": 147,
+      "project": 0,
+      "boundary": 3,
+      "unreached": 0
+    },
+    {
+      "mask": 148,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 149,
+      "project": 0,
+      "boundary": 3,
+      "unreached": 0
+    },
+    {
+      "mask": 150,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 151,
+      "project": 0,
+      "boundary": 6,
+      "unreached": 0
+    },
+    {
+      "mask": 152,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 153,
+      "project": 0,
+      "boundary": 7,
+      "unreached": 0
+    },
+    {
+      "mask": 154,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 155,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 156,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 157,
+      "project": 0,
+      "boundary": 6,
+      "unreached": 0
+    },
+    {
+      "mask": 158,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 159,
+      "project": 0,
+      "boundary": 37,
+      "unreached": 0
+    },
+    {
+      "mask": 160,
+      "project": 0,
+      "boundary": 31,
+      "unreached": 0
+    },
+    {
+      "mask": 161,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 162,
+      "project": 0,
+      "boundary": 5,
+      "unreached": 0
+    },
+    {
+      "mask": 163,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 164,
+      "project": 0,
+      "boundary": 9,
+      "unreached": 0
+    },
+    {
+      "mask": 165,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 166,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 167,
+      "project": 0,
+      "boundary": 3,
+      "unreached": 0
+    },
+    {
+      "mask": 168,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 169,
+      "project": 0,
+      "boundary": 3,
+      "unreached": 0
+    },
+    {
+      "mask": 170,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 171,
+      "project": 0,
+      "boundary": 2,
+      "unreached": 0
+    },
+    {
+      "mask": 172,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 173,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 174,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 175,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 176,
+      "project": 0,
+      "boundary": 3,
+      "unreached": 0
+    },
+    {
+      "mask": 177,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 178,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 179,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 180,
+      "project": 0,
+      "boundary": 2,
+      "unreached": 0
+    },
+    {
+      "mask": 181,
+      "project": 0,
+      "boundary": 3,
+      "unreached": 0
+    },
+    {
+      "mask": 182,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 183,
+      "project": 0,
+      "boundary": 19,
+      "unreached": 0
+    },
+    {
+      "mask": 184,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 185,
+      "project": 0,
+      "boundary": 83,
+      "unreached": 0
+    },
+    {
+      "mask": 186,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 187,
+      "project": 0,
+      "boundary": 8,
+      "unreached": 0
+    },
+    {
+      "mask": 188,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 189,
+      "project": 0,
+      "boundary": 36,
+      "unreached": 0
+    },
+    {
+      "mask": 190,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 191,
+      "project": 0,
+      "boundary": 308,
+      "unreached": 0
+    },
+    {
+      "mask": 192,
+      "project": 0,
+      "boundary": 2,
+      "unreached": 0
+    },
+    {
+      "mask": 193,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 194,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 195,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 196,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 197,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 198,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 199,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 200,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 201,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 202,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 203,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 204,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 205,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 206,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 207,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 208,
+      "project": 0,
+      "boundary": 2,
+      "unreached": 0
+    },
+    {
+      "mask": 209,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 210,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 211,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 212,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 213,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 214,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 215,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 216,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 217,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 218,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 219,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 220,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 221,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 222,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 223,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 224,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 225,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 226,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 227,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 228,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 229,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 230,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 231,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 232,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 233,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 234,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 235,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 236,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 237,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 238,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 239,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 240,
+      "project": 0,
+      "boundary": 7,
+      "unreached": 0
+    },
+    {
+      "mask": 241,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 242,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 243,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 244,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 245,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 246,
+      "project": 0,
+      "boundary": 1,
+      "unreached": 0
+    },
+    {
+      "mask": 247,
+      "project": 0,
+      "boundary": 2,
+      "unreached": 0
+    },
+    {
+      "mask": 248,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 249,
+      "project": 0,
+      "boundary": 3,
+      "unreached": 0
+    },
+    {
+      "mask": 250,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 251,
+      "project": 0,
+      "boundary": 8,
+      "unreached": 0
+    },
+    {
+      "mask": 252,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 253,
+      "project": 0,
+      "boundary": 13,
+      "unreached": 0
+    },
+    {
+      "mask": 254,
+      "project": 0,
+      "boundary": 0,
+      "unreached": 0
+    },
+    {
+      "mask": 255,
+      "project": 0,
+      "boundary": 176,
+      "unreached": 0
+    }
+  ],
+  "pairwise": [
+    [
+      4874,
+      1617,
+      2300,
+      3478,
+      3411,
+      2162,
+      285,
+      765
+    ],
+    [
+      1617,
+      1948,
+      1522,
+      1193,
+      1518,
+      965,
+      216,
+      607
+    ],
+    [
+      2300,
+      1522,
+      3060,
+      1654,
+      2226,
+      1201,
+      263,
+      647
+    ],
+    [
+      3478,
+      1193,
+      1654,
+      3565,
+      2710,
+      2015,
+      272,
+      706
+    ],
+    [
+      3411,
+      1518,
+      2226,
+      2710,
+      4629,
+      2217,
+      312,
+      772
+    ],
+    [
+      2162,
+      965,
+      1201,
+      2015,
+      2217,
+      3641,
+      325,
+      736
+    ],
+    [
+      285,
+      216,
+      263,
+      272,
+      312,
+      325,
+      516,
+      224
+    ],
+    [
+      765,
+      607,
+      647,
+      706,
+      772,
+      736,
+      224,
+      2981
+    ]
+  ],
+  "shared_by_all_names": {
+    "project": [],
+    "boundary": [
+      "AddCommGroup",
+      "AddCommGroup.toAddCommMonoid",
+      "AddCommGroup.toAddGroup",
+      "AddCommGroup.toDivisionAddCommMonoid",
+      "AddCommMagma.toAdd",
+      "AddCommMonoid.toAddCommSemigroup",
+      "AddCommMonoid.toAddMonoid",
+      "AddCommSemigroup.toAddCommMagma",
+      "AddGroup.toSubNegMonoid",
+      "AddGroupWithOne.toAddGroup",
+      "AddGroupWithOne.toAddMonoidWithOne",
+      "AddMonoid.toAddZeroClass",
+      "AddMonoidWithOne.toNatCast",
+      "AddMonoidWithOne.toOne",
+      "AddZero.toZero",
+      "AddZeroClass.toAddZero",
+      "Algebra.algebraMap",
+      "Algebra.id",
+      "Algebra.toModule",
+      "Algebra.toSMul",
+      "And",
+      "CharZero",
+      "CommMonoid.toMonoid",
+      "CommRing",
+      "CommRing.toCommMonoid",
+      "CommRing.toCommSemiring",
+      "CommRing.toNonAssocCommRing",
+      "CommRing.toNonUnitalCommRing",
+      "CommRing.toRing",
+      "CommSemiring.toSemiring",
+      "DFunLike.coe",
+      "Distrib.toAdd",
+      "Distrib.toMul",
+      "DistribMulAction.toDistribSMul",
+      "DistribMulAction.toMulAction",
+      "DistribSMul.toSMulZeroClass",
+      "DivisionRing.toRing",
+      "Dvd.dvd",
+      "Eq",
+      "Equiv",
+      "Equiv.instEquivLike",
+      "EquivLike.toFunLike",
+      "Exists",
+      "Field",
+      "Field.toCommRing",
+      "Field.toDivisionRing",
+      "Field.toSemifield",
+      "Filter.Eventually",
+      "Filter.cofinite",
+      "Fin",
+      "Fin.fintype",
+      "Fin.val",
+      "FiniteDimensional",
+      "Finset.range",
+      "Finset.sum",
+      "Finset.univ",
+      "Fintype",
+      "Function.Injective",
+      "HAdd.hAdd",
+      "HMul.hMul",
+      "HPow.hPow",
+      "HSMul.hSMul",
+      "HSub.hSub",
+      "HasQuotient.Quotient",
+      "Ideal",
+      "Iff",
+      "Int",
+      "Int.instCommRing",
+      "Int.instSemiring",
+      "Inv.inv",
+      "IsDomain",
+      "IsScalarTower",
+      "LE.le",
+      "LinearMap",
+      "LinearMap.instFunLike",
+      "Matrix",
+      "Matrix.det",
+      "Matrix.instHMulOfFintypeOfMulOfAddCommMonoid",
+      "Matrix.map",
+      "Matrix.mulVec",
+      "Matrix.one",
+      "Matrix.semiring",
+      "Matrix.smul",
+      "Matrix.sub",
+      "Matrix.zero",
+      "Membership.mem",
+      "Module.toDistribMulAction",
+      "Monoid.toNPow",
+      "Monoid.toSemigroup",
+      "MulAction.toSemigroupAction",
+      "MulZeroClass.toZero",
+      "NPow.toPow",
+      "Nat",
+      "Nat.Prime",
+      "Nat.cast",
+      "Ne",
+      "Neg.neg",
+      "NegZeroClass.toNeg",
+      "NegZeroClass.toZero",
+      "NonAssocCommRing.toNonAssocRing",
+      "NonUnitalCommRing.toNonUnitalNonAssocCommRing",
+      "NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing",
+      "NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring",
+      "Nonempty",
+      "NumberField",
+      "NumberField.RingOfIntegers",
+      "NumberField.instCommRingRingOfIntegers",
+      "OfNat.ofNat",
+      "One.toOfNat1",
+      "Or",
+      "PartialOrder.toPreorder",
+      "Pi.Function.module",
+      "Pi.addCommMonoid",
+      "Pi.instAdd",
+      "Pi.instSub",
+      "Preorder.toLE",
+      "Prod",
+      "Prod.fst",
+      "Prod.snd",
+      "Ring.toAddCommGroup",
+      "Ring.toAddGroupWithOne",
+      "Ring.toIntAlgebra",
+      "Ring.toSemiring",
+      "RingHom",
+      "RingHom.id",
+      "RingHom.instFunLike",
+      "SMulCommClass",
+      "SMulZeroClass.toSMul",
+      "Semifield.toCommSemiring",
+      "SemigroupAction.toSMul",
+      "Semiring.toAddCommMonoid",
+      "Semiring.toModule",
+      "Semiring.toMonoid",
+      "Semiring.toNonAssocSemiring",
+      "Set",
+      "Set.instLE",
+      "Set.instMembership",
+      "Set.instSingletonSet",
+      "Set.ofPred",
+      "SetLike.coe",
+      "SetLike.instMembership",
+      "Singleton.singleton",
+      "SubNegMonoid.toAddMonoid",
+      "SubNegMonoid.toSub",
+      "SubNegZeroMonoid.toNegZeroClass",
+      "Subgroup",
+      "Subgroup.instSetLike",
+      "Submodule",
+      "Submodule.instTop",
+      "Submodule.setLike",
+      "Submodule.span",
+      "SubtractionCommMonoid.toSubtractionMonoid",
+      "SubtractionMonoid.toSubNegZeroMonoid",
+      "Subtype",
+      "Sum",
+      "Top.top",
+      "Units.instGroup",
+      "Units.instInv",
+      "Units.val",
+      "ZMod",
+      "ZMod.commRing",
+      "Zero.toOfNat0",
+      "inferInstance",
+      "instAddNat",
+      "instDecidableEqFin",
+      "instDistribOfSemiring",
+      "instHAdd",
+      "instHMul",
+      "instHPow",
+      "instHSMul",
+      "instHSub",
+      "instLENat",
+      "instMulZeroClassOfSemiring",
+      "instOfNatNat",
+      "instSMulOfMul",
+      "ite"
+    ]
+  }
+}

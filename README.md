@@ -14,6 +14,8 @@ Each full-scale artwork is a 4096 × 4096 RGB image containing exactly 16,777,21
 
 [003 — Declaration calibration](studies/003-declaration-calibration/README.md) extracts real expression references from Lean core and maps a 209-declaration cone of `Nat.mod_lt` as a role-colored adjacency matrix. This is a calibration step, not a GL(n) proof export.
 
+[004 — Eight statements, 256 memberships](studies/004-statement-overlap/README.md) uses a compact kernel-derived GL(n) statement reference snapshot to encode eight selected headline cones in the red channel, with exact count glyphs for each membership class. It does not contain theorem proof-body dependencies.
+
 ## Reproduce
 
 Python 3.12 is recommended; the initial run used Python 3.12.16. Use your preferred virtual environment.
